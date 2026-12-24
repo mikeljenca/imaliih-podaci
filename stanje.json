@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "mape": {
+  "verzija": "2026-12-20",
+  "regije": {
+   "ba": {
+    "url": "https://github.com/mikeljenca/imaliih-podaci/releases/download/mape-2026-12-20/ba.pmtiles",
+    "bajtova": 137003881
+   },
+   "rs": {
+    "url": "https://github.com/mikeljenca/imaliih-podaci/releases/download/mape-2026-12-20/rs.pmtiles",
+    "bajtova": 135701646
+   },
+   "hr": {
+    "url": "https://github.com/mikeljenca/imaliih-podaci/releases/download/mape-2026-12-20/hr.pmtiles",
+    "bajtova": 152956699
+   }
+  }
+ },
+ "radari": {
+  "objavljeno": "2026-12-24T13:55:05.928Z",
+  "url": "https://raw.githubusercontent.com/mikeljenca/imaliih-podaci/main/radari.json"
+ }
+}
